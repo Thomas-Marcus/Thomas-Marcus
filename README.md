@@ -4,13 +4,27 @@
 
 Business Development, Datenanalyse und künstliche Intelligenz unter einem Dach: THE PATTERN MIND untersucht, wie Mensch und KI produktiv zusammenarbeiten – mit hermeneutischer Methodik und dem Ansatz der augmentativen Intelligenz.
 
-## Forschungslinie TPM ENERGY
+Methode ist **THE PATTERN DIALOG**: kritischer, evidenzbasierter Dialog zwischen Mensch und KI. Jede Aussage trägt einen von vier Zuständen – Fakt, Hypothese, Annahme, Entscheidungsvorschlag. Die letzte Entscheidung trifft der Mensch.
+
+Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**.
+
+## TPM ENERGY – Forschungslinie
+
+*Decision Intelligence für Energie und Infrastruktur.*
 
 | Stufe | Frage | Arbeit | Stand |
 | --- | --- | --- | --- |
 | 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://zenodo.org/records/24341519) | veröffentlicht |
 | 02 · Simulation | Was geschieht unter Stress? | [Energy System Resilience](https://github.com/Thomas-Marcus/energy-system-resilience) | in Arbeit |
 | 03 · Entscheidung | Welche Alternativen tragen unter welchen Bedingungen? | Energy Decision Architecture | Ziel |
+
+## TPM FINANCE
+
+*Decision Intelligence durch evidenzbasierte Risiko- und Prozessanalyse.*
+
+- Bewertung von Kosten, Risiken und Prozessen mit Evidenzstufen (E0–E3): Jede Aussage zeigt, wie belastbar sie ist.
+- Business Cases mit belastbarem ROI – von der Systemanalyse zur wirtschaftlichen Entscheidung.
+- Feldstudie Lieferlogistik (Last Mile): KPI-Modelle, Prozessoptimierung und Business Case mit ROI- und Break-even-Rechnung.
 
 ## Projekte
 
