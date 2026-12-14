@@ -15,7 +15,7 @@ Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**.
 | Stufe | Frage | Arbeit | Stand |
 | --- | --- | --- | --- |
 | 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://zenodo.org/records/24341519) | veröffentlicht |
-| 02 · Simulation | Was geschieht unter Stress? | [Energy System Resilience](https://github.com/Thomas-Marcus/energy-system-resilience) | in Arbeit |
+| 02 · Simulation | Was geschieht unter Stress? | Energy System Resilience | in Arbeit (Veröffentlichung Januar 2027) |
 | 03 · Entscheidung | Welche Alternativen tragen unter welchen Bedingungen? | Energy Decision Architecture | Ziel |
 
 ## TPM FINANCE
