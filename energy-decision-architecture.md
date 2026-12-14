@@ -5,8 +5,9 @@ Teil der Forschungslinie *Decision Intelligence für Energie und Infrastruktur* 
 
 | Stufe | Frage | Arbeit | Stand |
 |---|---|---|---|
-| 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://github.com/Thomas-Marcus/energiesystem-deutschland) | veröffentlicht |
+| 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://zenodo.org/records/24341519) | veröffentlicht |
 | 02 · Simulation | Was geschieht unter Stress? | Energy System Resilience | in Arbeit (Veröffentlichung Januar 2027) |
+| 02.1 · Speicherentscheidung | Welche Speichergröße und Fahrweise rechnet sich am Standort – und wann keine? | Anschlussforschung zu Energy System Resilience | Forschungsdesign |
 | **03 · Entscheidung** | **Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich?** | **Energy Decision Architecture** | **Forschungsdesign** |
 
 ---
@@ -43,7 +44,7 @@ Damit verbindet Stufe 03 Versorgungssicherheit und Wirtschaftlichkeit: Eine Opti
 ## Offene Forschungsfragen
 
 1. **Steuerbare, dezentrale Erzeugung aus Reststoffen:** Welche Rolle spielt sie in einer Dunkelflaute? Lagerbare Biomasse wirkt im System wie ein Speicher mit eigenem Brennstoff. Zu klären sind Größenordnung, Fahrweise, Verfügbarkeit der Reststoffe und Wirtschaftlichkeit, systemweit und lokal.
-2. **Batteriespeicher:** Ab wann rechnen sich Batteriespeicher unter realistischen Strompreisverläufen? Die Preisreihen werden nach der Methode des Fraunhofer-ISE-Strompreissimulators selbst nachgebildet.
+2. **Batteriespeicher:** Ab wann rechnen sich Batteriespeicher unter realistischen Strompreisverläufen? Die Preisreihen werden nach der Methode des Fraunhofer-ISE-Strompreissimulators selbst nachgebildet. Für Speicher am Standort liefert Stufe 02.1 die Grundlage: Dimensionierung, Fahrweise und Tarif am Netzanschlusspunkt, einschließlich der Alternative, nicht zu investieren. Ausgangspunkt sind die Anwendungsfälle Schnellladestandort und Heimspeicher der Studie aus Stufe 01 (Abschnitte 6.3 und 6.4).
 
 Weitere Fragen werden aufgenommen, sobald die Ergebnisse von Stufe 02 vorliegen.
 
