@@ -7,20 +7,37 @@ Teil der Forschungslinie *Decision Intelligence für Energie und Infrastruktur* 
 |---|---|---|---|
 | 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://github.com/Thomas-Marcus/energiesystem-deutschland) | veröffentlicht |
 | 02 · Simulation | Was geschieht unter Stress? | Energy System Resilience | in Arbeit (Veröffentlichung Januar 2027) |
-| **03 · Entscheidung** | **Welche Alternativen tragen unter welchen Bedingungen?** | **Energy Decision Architecture** | **Forschungsdesign** |
+| **03 · Entscheidung** | **Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich?** | **Energy Decision Architecture** | **Forschungsdesign** |
 
 ---
 
 ## Leitfrage
 
-Welche Alternativen tragen unter welchen Bedingungen?
+Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich?
 
-Stufe 02 zeigt, wo die Stromversorgung unter Stress an ihre Grenzen kommt. Stufe 03 übersetzt diese Ergebnisse in Entscheidungen: Welche Optionen sichern die Versorgung, was kosten sie, und unter welchen Annahmen bleiben sie tragfähig?
+Stufe 02 zeigt, wo die Stromversorgung unter Stress an ihre Grenzen kommt. Stufe 03 übersetzt diese Ergebnisse in Business Use Cases: Welche Optionen sichern die Versorgung, was kosten sie, was bringen sie ein, und unter welchen Annahmen bleiben sie tragfähig?
+
+## Business Use Cases mit ROI
+
+Kern von Stufe 03 sind Business Use Cases für die Energiewirtschaft. Jede Option wird als Investitionsentscheidung gerechnet, nicht als technische Möglichkeit beschrieben.
+
+Jeder Use Case enthält:
+
+| Baustein | Inhalt |
+|---|---|
+| Investition | Investitionsbedarf, Bauzeit, Finanzierung |
+| Betrieb | Betriebs-, Wartungs- und Brennstoffkosten |
+| Erlöse | alle Erlösströme, z. B. Strom in Knappheitsstunden, Wärme, Systemdienstleistungen, CO₂-Entnahme |
+| Wert gesicherter Leistung | was eine Option in den Stressfenstern aus Stufe 02 zur Versorgungssicherheit beiträgt |
+| Rendite | ROI, Amortisationszeit und Kapitalwert (NPV) |
+| Robustheit | Sensitivitäten über Preise, Zinsen und Wetterjahre: Unter welchen Bedingungen kippt der Business Case? |
+| Entscheidungsvorlage | klare Empfehlung mit Bandbreite und offen benannten Annahmen |
+
+Damit verbindet Stufe 03 Versorgungssicherheit und Wirtschaftlichkeit: Eine Option überzeugt erst, wenn sie unter Stress trägt und sich betriebswirtschaftlich rechnet.
 
 ## Ansatz
 
 - **Robuste Entscheidungen unter Unsicherheit:** Eine Option gilt nicht als gut, weil sie in einem Szenario gewinnt, sondern weil sie über viele Szenarien trägt.
-- **Business Use Cases:** Jede Option wird als betriebswirtschaftlicher Fall gerechnet, mit Kosten, Erlösen und dem Wert gesicherter Leistung in Knappheitsstunden.
 - **Prüfbarkeit:** Jede Annahme ist belegt oder als offen gekennzeichnet. Rechnungen werden unabhängig gegengeprüft.
 
 ## Offene Forschungsfragen
@@ -32,7 +49,7 @@ Weitere Fragen werden aufgenommen, sobald die Ergebnisse von Stufe 02 vorliegen.
 
 ## Stand
 
-Forschungsdesign in Vorbereitung. Die Arbeit beginnt nach der Veröffentlichung von Stufe 02.
+Forschungsdesign in Vorbereitung. Die Arbeit an den Business Use Cases beginnt nach der Veröffentlichung von Stufe 02.
 
 ---
 
