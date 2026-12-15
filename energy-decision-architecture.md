@@ -8,7 +8,7 @@ Teil der Forschungslinie *Decision Intelligence für Energie und Infrastruktur* 
 | 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://zenodo.org/records/24341519) | veröffentlicht |
 | 02 · Simulation | Was geschieht unter Stress? | Energy System Resilience | in Arbeit (Veröffentlichung Januar 2027) |
 | 02.1 · Speicherentscheidung | Welche Speichergröße und Fahrweise rechnet sich am Standort – und wann keine? | Anschlussforschung zu Energy System Resilience | Forschungsdesign |
-| **03 · Entscheidung** | **Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich?** | **Energy Decision Architecture** | **Forschungsdesign** |
+| **03 · Entscheidung** | **Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich?** | **Energy Decision Architecture** | **Forschungsdesign (Beginn Februar 2027)** |
 
 ---
 
@@ -50,7 +50,7 @@ Weitere Fragen werden aufgenommen, sobald die Ergebnisse von Stufe 02 vorliegen.
 
 ## Stand
 
-Forschungsdesign in Vorbereitung. Die Arbeit an den Business Use Cases beginnt nach der Veröffentlichung von Stufe 02.
+Forschungsdesign in Vorbereitung. Die Arbeit an den Business Use Cases beginnt im Februar 2027, nach der Veröffentlichung von Stufe 02.
 
 ---
 

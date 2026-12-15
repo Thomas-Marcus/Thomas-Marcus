@@ -17,7 +17,7 @@ Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**.
 | 01 · Beschreibung | Was ist passiert, welche Muster zeigen die Daten? | [Vom Mengenziel zur Systemfrage – Energiesystem Deutschland 2015–2025](https://zenodo.org/records/24341519) | veröffentlicht |
 | 02 · Simulation | Was geschieht unter Stress? | Energy System Resilience | in Arbeit (Veröffentlichung Januar 2027) |
 | 02.1 · Speicherentscheidung | Welche Speichergröße und Fahrweise rechnet sich am Standort – und wann keine? | Anschlussforschung zu Energy System Resilience | Forschungsdesign |
-| 03 · Entscheidung | Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich? | [Energy Decision Architecture](https://github.com/Thomas-Marcus/Thomas-Marcus/blob/main/energy-decision-architecture.md) | Forschungsdesign |
+| 03 · Entscheidung | Welche Alternativen tragen unter welchen Bedingungen, und welche rechnen sich? | [Energy Decision Architecture](https://github.com/Thomas-Marcus/Thomas-Marcus/blob/main/energy-decision-architecture.md) | Forschungsdesign (Beginn Februar 2027) |
 
 ## TPM FINANCE
 
