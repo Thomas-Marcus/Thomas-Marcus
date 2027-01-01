@@ -46,7 +46,7 @@ Alle Hefte ansehen und bestellen: [thepatternmind.de/lernhefte.html](https://the
 
 ## Projekte
 
-- **[energy-system-resilience](https://github.com/Thomas-Marcus/energy-system-resilience)** – Stromversorgung unter Stress: Dunkelflauten, Lastverschiebung und Portfolios aus Kraftwerk, Batterie und Flexibilität an gemessenen SMARD-Daten. Baut auf Grochowicz et al. (2026, *Nature Sustainability*) auf (Python, gemischt-ganzzahlige Optimierung)
+- **energy-system-resilience** (Veröffentlichung Januar 2027) – Stromversorgung unter Stress: Dunkelflauten, Lastverschiebung und Portfolios aus Kraftwerk, Batterie und Flexibilität an gemessenen SMARD-Daten. Baut auf Grochowicz et al. (2026, *Nature Sustainability*) auf (Python, gemischt-ganzzahlige Optimierung)
 - **[energiesystem-deutschland](https://github.com/Thomas-Marcus/energiesystem-deutschland)** – Systemanalyse des deutschen Stromsystems 2015–2025 mit offenen SMARD-Daten (Python); Preprint auf [Zenodo](https://zenodo.org/records/24341519)
 - **[lernhefte](https://github.com/Thomas-Marcus/lernhefte)** – Projekt Schule: Leseproben und Regeln der Lernhefte
 - **[thepatternmind-site](https://github.com/Thomas-Marcus/thepatternmind-site)** – Website von THE PATTERN MIND
