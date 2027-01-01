@@ -6,7 +6,7 @@ Business Development, Datenanalyse und künstliche Intelligenz unter einem Dach:
 
 Methode ist **THE PATTERN DIALOG**: kritischer, evidenzbasierter Dialog zwischen Mensch und KI. Jede Aussage trägt einen von vier Zuständen – Fakt, Hypothese, Annahme, Entscheidungsvorschlag. Die letzte Entscheidung trifft der Mensch.
 
-Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**.
+Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**. Dazu kommt das **Projekt Schule**: Lernhefte, die Technik einfach erklären.
 
 ## TPM ENERGY – Forschungslinie
 
@@ -27,10 +27,28 @@ Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**.
 - Business Cases mit belastbarem ROI – von der Systemanalyse zur wirtschaftlichen Entscheidung.
 - Feldstudie Lieferlogistik (Last Mile): KPI-Modelle, Prozessoptimierung und Business Case mit ROI- und Break-even-Rechnung.
 
+## Projekt Schule – Technikfragen einfach erklärt
+
+*Lernhefte für Neugierige ab Klasse 9. Wer wirklich versteht, wie etwas funktioniert, nimmt Ergebnisse nicht einfach hin.*
+
+Was passiert in einem Chip? Wie lernt eine KI? Woher kommt der Strom? Jedes Heft beantwortet eine dieser Fragen auf 24 Seiten: mit Bildern, Rätseln und Aufgaben für Stift und Papier, belegt mit Quellen und mit eigenem Lösungsheft.
+
+| Heft | Thema | Leseprobe (PDF) |
+| --- | --- | --- |
+| 1 | **Leipzig, Leibniz und die Milliarden Transistoren** – wie aus 0 und 1 Computer werden | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_EN.pdf) |
+| 2 | **Die Maschine, die aus Fehlern lernt** – wie künstliche Intelligenz lernt | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_EN.pdf) |
+| 3 | **Strom: Wie er fließt und wer ihn bremst** – von der Batterie bis zur Leuchtdiode | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V1.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V1.pdf) |
+| 4 | **Strom: Woher er kommt und warum er nie Pause macht** – vom Magneten bis zur Ladebuchse | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_DE_V1.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_EN_V1.pdf) |
+
+**In Planung:** Heft 5 „Funk und Internet“ · Sonderheft „Kryptographie“ · Heft 6 „Das Stromnetz von morgen“
+
+Alle Hefte ansehen und bestellen: [thepatternmind.de/lernhefte.html](https://thepatternmind.de/lernhefte.html) · Repository: [lernhefte](https://github.com/Thomas-Marcus/lernhefte)
+
 ## Projekte
 
 - **[energy-system-resilience](https://github.com/Thomas-Marcus/energy-system-resilience)** – Stromversorgung unter Stress: Dunkelflauten, Lastverschiebung und Portfolios aus Kraftwerk, Batterie und Flexibilität an gemessenen SMARD-Daten. Baut auf Grochowicz et al. (2026, *Nature Sustainability*) auf (Python, gemischt-ganzzahlige Optimierung)
 - **[energiesystem-deutschland](https://github.com/Thomas-Marcus/energiesystem-deutschland)** – Systemanalyse des deutschen Stromsystems 2015–2025 mit offenen SMARD-Daten (Python); Preprint auf [Zenodo](https://zenodo.org/records/24341519)
+- **[lernhefte](https://github.com/Thomas-Marcus/lernhefte)** – Projekt Schule: Leseproben und Regeln der Lernhefte
 - **[thepatternmind-site](https://github.com/Thomas-Marcus/thepatternmind-site)** – Website von THE PATTERN MIND
 
 ## Forschung
