@@ -31,7 +31,7 @@ Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**. Dazu kommt das **Projekt 
 
 *Lernhefte für Neugierige: die Zorgs für Klasse 3 und 4, Heft 1 bis 4 für die Klassen 9 und 10. Wer wirklich versteht, wie etwas funktioniert, nimmt Ergebnisse nicht einfach hin.*
 
-Was passiert in einem Chip? Wie lernt eine KI? Woher kommt der Strom? Jedes Heft beantwortet eine dieser Fragen auf 24 Seiten: mit Bildern, Rätseln und Aufgaben für Stift und Papier, belegt mit Quellen und mit eigenem Lösungsheft.
+Was passiert in einem Chip? Wie lernt eine KI? Woher kommt der Strom? Jedes Heft beantwortet eine dieser Fragen auf 16 oder 24 Seiten: mit Bildern, Rätseln und Aufgaben für Stift und Papier, belegt mit Quellen und mit eigenem Lösungsheft.
 
 | Heft | Thema | Leseprobe (PDF) |
 | --- | --- | --- |
