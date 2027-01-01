@@ -35,10 +35,10 @@ Was passiert in einem Chip? Wie lernt eine KI? Woher kommt der Strom? Jedes Heft
 
 | Heft | Thema | Leseprobe (PDF) |
 | --- | --- | --- |
-| 1 | **Leipzig, Leibniz und die Milliarden Transistoren** – wie aus 0 und 1 Computer werden | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V16_Leseprobe_EN.pdf) |
+| 1 | **Leipzig, Leibniz und die Milliarden Transistoren** – wie aus 0 und 1 Computer werden | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V17_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-01-leibniz-transistoren/leseprobe/Leipzig_Leibniz_Transistoren_V17_Leseprobe_EN.pdf) |
 | 2 | **Die Maschine, die aus Fehlern lernt** – wie künstliche Intelligenz lernt | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_EN.pdf) |
-| 3 | **Strom: Wie er fließt und wer ihn bremst** – von der Batterie bis zur Leuchtdiode | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V1.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V1.pdf) |
-| 4 | **Strom: Woher er kommt und warum er nie Pause macht** – vom Magneten bis zur Ladebuchse | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_DE_V1.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_EN_V1.pdf) |
+| 3 | **Strom: Wie er fließt und wer ihn bremst** – von der Batterie bis zur Leuchtdiode | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V2.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V2.pdf) |
+| 4 | **Strom: Woher er kommt und warum er nie Pause macht** – vom Magneten bis zur Ladebuchse | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_DE_V2.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_EN_V2.pdf) |
 
 **In Planung:** Heft 5 „Funk und Internet“ · Sonderheft „Kryptographie“ · Heft 6 „Das Stromnetz von morgen“
 
