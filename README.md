@@ -29,7 +29,7 @@ Zwei Kernbereiche: **TPM ENERGY** und **TPM FINANCE**. Dazu kommt das **Projekt 
 
 ## Projekt Schule – Technikfragen einfach erklärt
 
-*Lernhefte für Neugierige ab Klasse 9. Wer wirklich versteht, wie etwas funktioniert, nimmt Ergebnisse nicht einfach hin.*
+*Lernhefte für Neugierige: die Zorgs für Klasse 3 und 4, Heft 1 bis 4 für die Klassen 9 und 10. Wer wirklich versteht, wie etwas funktioniert, nimmt Ergebnisse nicht einfach hin.*
 
 Was passiert in einem Chip? Wie lernt eine KI? Woher kommt der Strom? Jedes Heft beantwortet eine dieser Fragen auf 24 Seiten: mit Bildern, Rätseln und Aufgaben für Stift und Papier, belegt mit Quellen und mit eigenem Lösungsheft.
 
@@ -39,6 +39,8 @@ Was passiert in einem Chip? Wie lernt eine KI? Woher kommt der Strom? Jedes Heft
 | 2 | **Die Maschine, die aus Fehlern lernt** – wie künstliche Intelligenz lernt | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-02-ki/leseprobe/Die_Maschine_die_aus_Fehlern_lernt_Leseprobe_EN.pdf) |
 | 3 | **Strom: Wie er fließt und wer ihn bremst** – von der Batterie bis zur Leuchtdiode | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_DE_V2.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-03-strom/leseprobe/Elektronik_Leseprobe_EN_V2.pdf) |
 | 4 | **Strom: Woher er kommt und warum er nie Pause macht** – vom Magneten bis zur Ladebuchse | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_DE_V2.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/heft-04-energie/leseprobe/Energie_Leseprobe_EN_V2.pdf) |
+| Zorgs 1 | **Warum landet Bytes Post bei Ping?** – wie eine Maschine lernt, für Klasse 3 und 4 | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/zorgs-band-1-bytes-post/leseprobe/Zorgs_Band_1_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/zorgs-band-1-bytes-post/leseprobe/Zorgs_Band_1_Leseprobe_EN.pdf) |
+| Zorgs 2 | **Warum bleibt Pings Lampe dunkel?** – Strom und Befehle, für Klasse 3 und 4 | [Deutsch](https://github.com/Thomas-Marcus/lernhefte/blob/main/zorgs-band-2-pings-lampe/leseprobe/Zorgs_Band_2_Leseprobe_DE.pdf) · [Englisch](https://github.com/Thomas-Marcus/lernhefte/blob/main/zorgs-band-2-pings-lampe/leseprobe/Zorgs_Band_2_Leseprobe_EN.pdf) |
 
 **In Planung:** Heft 5 „Funk und Internet“ · Sonderheft „Kryptographie“ · Heft 6 „Das Stromnetz von morgen“
 
